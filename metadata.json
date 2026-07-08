@@ -1,0 +1,8 @@
+{
+  "name": "Anton Tour Service",
+  "description": "fokus bali, sewa mobil motor",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
